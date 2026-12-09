@@ -1,0 +1,113 @@
+[
+  {
+    "id": "sourdough-klasik",
+    "name": "Sourdough Klasik",
+    "category": "Sourdough",
+    "price": 48000,
+    "badge": "Best Seller",
+    "desc": "Roti sourdough artisan dengan kulit renyah dan remah lembut. Fermentasi alami 24 jam, tanpa ragi instan.",
+    "weight": "500 g",
+    "ingredients": ["Tepung organik", "Starter sourdough", "Air", "Garam laut"],
+    "variant": ["Roti utuh", "Setengah potong", "Iris"]
+  },
+  {
+    "id": "sourdough-kampung",
+    "name": "Sourdough Whole Grain",
+    "category": "Sourdough",
+    "price": 52000,
+    "badge": "New",
+    "desc": "Sourdough gandum utuh dengan rasa nutty dan tekstur padat. Kaya serat dan biji-bijian.",
+    "weight": "450 g",
+    "ingredients": ["Tepung gandum utuh", "Starter sourdough", "Ragi", "Garam laut", "Biji rami"],
+    "variant": ["Roti utuh", "Iris"]
+  },
+  {
+    "id": "croissant-butter",
+    "name": "Croissant Butter",
+    "category": "Croissant",
+    "price": 28000,
+    "badge": "Best Seller",
+    "desc": "Croissant klasik dengan 27 lapis pastry dan butter premium Prancis. Renyah di luar, lembut di dalam.",
+    "weight": "90 g",
+    "ingredients": ["Tepung protein tinggi", "Butter Prancis", "Ragi", "Susu", "Gula"],
+    "variant": ["Original", "Coklat", "Almond"]
+  },
+  {
+    "id": "croissant-almond",
+    "name": "Croissant Almond",
+    "category": "Croissant",
+    "price": 34000,
+    "badge": "New",
+    "desc": "Croissant almond dengan filling cream almond dan topping almond panggang. Manis gurih seimbang.",
+    "weight": "110 g",
+    "ingredients": ["Croissant butter", "Cream almond", "Almond", "Gula halus"],
+    "variant": ["Original", "Coklat"]
+  },
+  {
+    "id": "cakes-sourdough",
+    "name": "Pain au Chocolat",
+    "pattern": "pastry",
+    "category": "Pastry",
+    "price": 32000,
+    "badge": "",
+    "desc": "Pastry lembut dengan isian coklat Belgia setengah leleh. Pas untuk sarapan yang manis.",
+    "weight": "100 g",
+    "ingredients": ["Tepung", "Butter", "Coklat Belgia", "Ragi", "Gula"],
+    "variant": ["Original"]
+  },
+  {
+    "id": "cookies-chocchip",
+    "name": "Cookies Choc Chip",
+    "category": "Cookies",
+    "price": 25000,
+    "badge": "Best Seller",
+    "desc": "Cookies klasik dengan chocolate chip yang meleleh. Renyah di pinggir, lembut di tengah.",
+    "weight": "150 g / 4 pcs",
+    "ingredients": ["Tepung", "Butter", "Coklat chip", "Gula merah", "Telur"],
+    "variant": ["4 pcs", "8 pcs"]
+  },
+  {
+    "id": "cookies-butter",
+    "name": "Cookies Butter",
+    "category": "Cookies",
+    "price": 22000,
+    "badge": "",
+    "desc": "Cookies butter klasik dengan tekstur renyah dan aroma butter yang harum.",
+    "weight": "120 g / 4 pcs",
+    "ingredients": ["Tepung", "Butter", "Gula", "Vanilla"],
+    "variant": ["4 pcs", "8 pcs"]
+  },
+  {
+    "id": "banana-cake",
+    "name": "Banana Cake",
+    "category": "Cake",
+    "price": 55000,
+    "badge": "New",
+    "desc": "Cake pisang paling lembut dengan potongan pisang asli. Moist dan tidak terlalu manis.",
+    "weight": "400 g",
+    "ingredients": ["Pisang", "Tepung", "Butter", "Gula", "Telur"],
+    "variant": ["Loyang utuh", "Slice"]
+  },
+  {
+    "id": "sourdough-rosmary",
+    "name": "Focaccia Rosemary",
+    "category": "Pastry",
+    "price": 38000,
+    "badge": "",
+    "desc": "Focaccia Italia dengan rosemary segar, minyak zaitun, dan tomat ceri.",
+    "weight": "300 g",
+    "ingredients": ["Tepung", "Minyak zaitun", "Rosemary", "Tomat ceri", "Garam"],
+    "variant": ["Original"]
+  },
+  {
+    "id": "cinnamon-roll",
+    "name": "Cinnamon Roll",
+    "category": "Pastry",
+    "price": 30000,
+    "badge": "Best Seller",
+    "desc": "Roti gulung kayu manis dengan cream cheese glaze. Wangi rempah dan lembut.",
+    "weight": "140 g",
+    "ingredients": ["Tepung", "Butter", "Kayu manis", "Gula", "Cream cheese"],
+    "variant": ["Original", "Pecan"]
+  }
+]
