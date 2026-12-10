@@ -2,67 +2,84 @@
 <html lang="id" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontak — RaRoti Bakery</title>
-  <meta name="description" content="Hubungi RaRoti Bakery untuk pre-order, pertanyaan, atau kerjasama.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kontak &amp; Pre-Order — RaRoti. Bakery</title>
+  <meta name="description" content="Hubungi RaRoti. Bakery untuk pre-order batch pagi, katering acara, atau kunjungan langsung ke toko kami di Prawirotaman, Yogyakarta.">
+  <script>(function(){var d=document.documentElement;d.classList.add('js-ready');try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');d.setAttribute('data-theme',t);if(sessionStorage.getItem('raroti_nav')==='1'){sessionStorage.removeItem('raroti_nav');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)d.classList.add('is-entering');}}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/reveal-animations.css">
 </head>
-<body>
+<body data-page="contact">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true"><span class="page-curtain__brand">RaRoti<span>.</span></span></div>
 
-  <header class="site-header">
-    <nav class="nav container">
+  <header class="site-header site-header--solid">
+    <nav class="nav container" aria-label="Navigasi utama">
       <a href="index.html" class="brand">RaRoti<span>.</span></a>
-      <ul class="nav__links" id="navLinks">
+      <ul class="nav__links">
         <li><a href="index.html">Home</a></li>
         <li><a href="menu.html">Menu</a></li>
         <li><a href="about.html">Tentang</a></li>
-        <li><a href="contact.html" class="active">Kontak</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Kontak</a></li>
       </ul>
       <div class="nav__actions">
-        <button class="nav__icon" data-cart-open aria-label="Buka keranjang">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <button type="button" class="icon-btn" data-cart-open aria-label="Buka keranjang belanja">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L5 3H2"/></svg>
           <span class="cart-count">0</span>
         </button>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Ganti tema">
-          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ganti tema tampilan" aria-pressed="false" title="Ganti tema">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <button class="nav__icon nav__toggle" id="navToggle" aria-label="Buka menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <button type="button" class="icon-btn nav__toggle" id="navToggle" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
         </button>
       </div>
     </nav>
   </header>
 
-  <div class="mobile-menu" id="mobileMenu">
-    <button class="mobile-menu__close" data-close-menu aria-label="Tutup menu">✕</button>
-    <a href="index.html">Home</a>
-    <a href="menu.html">Menu</a>
-    <a href="about.html">Tentang</a>
-    <a href="contact.html" class="active">Kontak</a>
-    <span class="mobile-menu__line">Dari oven, untuk kamu.</span>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <a href="index.html" class="brand">RaRoti<span>.</span></a>
+      <button type="button" class="icon-btn" data-close-menu aria-label="Tutup menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html" class="active">Kontak</a>
+    </div>
+    <div class="mobile-menu__foot">
+      <span>Dari oven, untuk kamu.</span>
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ganti tema tampilan">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
   </div>
 
   <main>
     <section class="page-hero">
-      <div class="container" data-reveal>
-        <h1>Kontak Kami</h1>
-        <p>Pre-order, pertanyaan, atau sekadar menyapa — kami siap membantu.</p>
-        <div class="page-hero__crumb"><a href="index.html">Home</a> / Kontak</div>
+      <div class="container">
+        <div class="page-hero__crumb" data-reveal="up"><a href="index.html">Home</a><span>/</span><span>Kontak</span></div>
+        <h1 data-reveal="mask">Kontak &amp; Pre-Order</h1>
+        <p data-reveal="up">Kirim pesanan pre-order dari keranjangmu, tanyakan stok batch pagi, atau rencanakan sajian katering bersama RaRoti.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
         <div class="contact-grid">
-          <!-- Form -->
-          <div data-reveal="left">
+          <div data-reveal="up">
             <form class="contact-form" id="contactForm">
-              <h2 style="font-size:1.5rem;margin-bottom:var(--space-3)">Kirim Pesan</h2>
+              <h2>Kirim Pesanan atau Pesan</h2>
+              <div class="order-summary" id="orderSummary" hidden></div>
+
               <div class="field">
                 <label for="nama">Nama Lengkap</label>
                 <input type="text" id="nama" required placeholder="Nama kamu">
@@ -75,51 +92,72 @@
                 <label for="topik">Topik</label>
                 <select id="topik" required>
                   <option value="">Pilih topik</option>
-                  <option>Pre-order & Pembelian</option>
-                  <option>Pertanyaan Produk</option>
-                  <option>Kerjasama / Katering</option>
-                  <option>Lainnya</option>
+                  <option value="Pre-order &amp; Pembelian">Pre-order &amp; Pembelian</option>
+                  <option value="Pertanyaan Produk">Pertanyaan Produk</option>
+                  <option value="Kerjasama / Katering">Kerjasama / Katering</option>
+                  <option value="Lainnya">Lainnya</option>
                 </select>
               </div>
               <div class="field">
-                <label for="pesan">Pesan</label>
-                <textarea id="pesan" required placeholder="Tulis pesanmu di sini..."></textarea>
+                <label for="pesan">Catatan atau Pesan</label>
+                <textarea id="pesan" required placeholder="Cantumkan jadwal pengambilan atau catatan khusus..."></textarea>
               </div>
               <button type="submit" class="btn btn--primary btn--block">Kirim Pesan</button>
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
             </form>
           </div>
 
-          <!-- Info -->
-          <div class="contact-info" data-reveal="right">
+          <div class="contact-info" data-reveal-group>
             <div class="info-card">
-              <h4>📍 Alamat</h4>
-              <p>Jl. Sari Roti No. 12, Kemang,<br>Jakarta Selatan 12730</p>
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Alamat Toko</h3>
+                <p>Jl. Prawirotaman No. 12, Mergangsan,<br>Yogyakarta 55153</p>
+              </div>
             </div>
             <div class="info-card">
-              <h4>🕙 Jam Buka</h4>
-              <p>Senin – Sabtu: 07.00 – 20.00<br>Minggu: 08.00 – 15.00</p>
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <h3>Jam Buka</h3>
+                <p>Senin &ndash; Sabtu: 07.00 &ndash; 20.00<br>Minggu: 08.00 &ndash; 15.00</p>
+              </div>
             </div>
             <div class="info-card">
-              <h4>📞 Kontak</h4>
-              <p>+62 812-3456-7890<br>hello@rotibakery.id</p>
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3>Telepon &amp; Email</h3>
+                <p>+62 812-3456-7890<br>hello@raroti.id</p>
+              </div>
             </div>
             <div class="info-card">
-              <h4>💬 Media Sosial</h4>
-              <p>@rotibakery — Instagram, TikTok<br>ROTI Bakery — Facebook</p>
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <h3>Media Sosial</h3>
+                <p>@raroti.bakery (Instagram &amp; TikTok)<br>RaRoti Bakery (Facebook)</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Map placeholder -->
-    <section class="section section--sand">
+    <section class="section section--compact">
       <div class="container">
-        <div class="cta-banner" data-reveal="zoom">
+        <div class="cta-banner" data-reveal="up">
+          <img class="cta-banner__bg" src="assets/images/story-atelier.jpg" alt="" aria-hidden="true" loading="lazy">
           <div class="cta-banner__inner">
-            <h2>Mampir ke Toko Kami</h2>
-            <p>Kami selalu hangat menyambutmu. Coba sourdough & croissant favoritmu langsung di tempat.</p>
-            <a href="menu.html" class="btn btn--light">Lihat Menu</a>
+            <span class="eyebrow">Kunjungan Langsung</span>
+            <h2>Mampir ke Dapur <em>Jogja</em></h2>
+            <p>Cicipi sourdough dan croissant hangat langsung saat baru keluar dari pemanggangan pagi kami.</p>
+            <a href="menu.html" class="btn btn--primary">Lihat Menu Harian</a>
           </div>
         </div>
       </div>
@@ -131,10 +169,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand brand--large">RaRoti<span>.</span></a>
-          <p>Bakery artisan yang memanggang segar setiap hari dengan bahan organik dan fermentasi alami. Dari oven, untuk kamu.</p>
+          <p>Bakery artisan yang memanggang segar setiap hari dengan bahan organik pilihan dan fermentasi alami. Dari oven, untuk kamu.</p>
         </div>
         <div class="footer-col">
-          <h4>Menu</h4>
+          <h4>Navigasi</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="menu.html">Menu</a></li>
@@ -148,56 +186,44 @@
             <li><a href="menu.html#sourdough">Sourdough</a></li>
             <li><a href="menu.html#croissant">Croissant</a></li>
             <li><a href="menu.html#pastry">Pastry</a></li>
-            <li><a href="menu.html#cake">Cake & Cookies</a></li>
+            <li><a href="menu.html#cake">Cake</a></li>
+            <li><a href="menu.html#cookies">Cookies</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Newsletter</h4>
-          <p>Dapatkan info roti baru & promo spesial.</p>
+          <p>Dapatkan kabar jadwal oven dan menu musiman terbaru.</p>
           <form class="footer-news" id="newsForm">
-            <input type="email" placeholder="Email kamu" required aria-label="Email">
+            <input type="email" placeholder="Email kamu" required aria-label="Alamat email untuk newsletter">
             <button type="submit">Kirim</button>
           </form>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 RaRoti Bakery. All rights reserved.</span>
+        <span>&copy; 2026 RaRoti. Bakery. Seluruh hak cipta dilindungi.</span>
         <span>Dari oven, untuk kamu.</span>
       </div>
     </div>
   </footer>
 
-  <div class="cart-drawer" id="cartDrawer">
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
     <div class="cart-drawer__head">
-      <h3>Keranjang</h3>
-      <button class="cart-drawer__close" data-cart-close aria-label="Tutup keranjang">✕</button>
+      <h3 id="cartTitle">Keranjang</h3>
+      <button type="button" class="icon-btn" data-cart-close aria-label="Tutup keranjang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
     <div class="cart-drawer__body" id="cartBody"></div>
     <div class="cart-drawer__foot">
       <div class="cart-total"><span>Total</span><b id="cartTotal">Rp0</b></div>
-      <button class="btn btn--primary btn--block" onclick="window.location.href='contact.html'">Checkout</button>
+      <a href="contact.html" class="btn btn--primary btn--block">Checkout</a>
     </div>
-  </div>
+  </aside>
   <div class="overlay" id="overlay"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/reveal-animations.js"></script>
-  <script src="assets/js/theme-toggle.js"></script>
-  <script>
-    (function () {
-      const form = document.getElementById('contactForm');
-      if (form) form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const nama = document.getElementById('nama').value.trim();
-        window.ROTI.showToast('Terima kasih ' + nama + '! Pesanmu sudah terkirim.');
-        alert('Terima kasih ' + nama + '! Pesanmu sudah terkirim. Kami akan segera menghubungimu.');
-        form.reset();
-      });
-
-      const news = document.getElementById('newsForm');
-      if (news) news.addEventListener('submit', (e) => { e.preventDefault(); window.ROTI.showToast('Terima kasih! Kamu sudah berlangganan.'); alert('Terima kasih! Kamu sudah berlangganan.'); e.target.reset(); });
-    })();
-  </script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/reveal.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
 </body>
 </html>

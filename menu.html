@@ -2,71 +2,92 @@
 <html lang="id" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu — RaRoti Bakery</title>
-  <meta name="description" content="Menjelajahi seluruh menu roti artisan RaRoti: sourdough, croissant, pastry, cake, dan cookies.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Menu — RaRoti. Bakery</title>
+  <meta name="description" content="Jelajahi seluruh menu roti artisan RaRoti.: sourdough, croissant, pastry, cake, dan cookies panggang segar setiap pagi.">
+  <script>(function(){var d=document.documentElement;d.classList.add('js-ready');try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');d.setAttribute('data-theme',t);if(sessionStorage.getItem('raroti_nav')==='1'){sessionStorage.removeItem('raroti_nav');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)d.classList.add('is-entering');}}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/reveal-animations.css">
 </head>
-<body>
+<body data-page="menu">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true"><span class="page-curtain__brand">RaRoti<span>.</span></span></div>
 
-  <header class="site-header">
-    <nav class="nav container">
+  <header class="site-header site-header--solid">
+    <nav class="nav container" aria-label="Navigasi utama">
       <a href="index.html" class="brand">RaRoti<span>.</span></a>
-      <ul class="nav__links" id="navLinks">
+      <ul class="nav__links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
         <li><a href="about.html">Tentang</a></li>
         <li><a href="contact.html">Kontak</a></li>
       </ul>
       <div class="nav__actions">
-        <button class="nav__icon" data-cart-open aria-label="Buka keranjang">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <button type="button" class="icon-btn" data-cart-open aria-label="Buka keranjang belanja">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L5 3H2"/></svg>
           <span class="cart-count">0</span>
         </button>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Ganti tema">
-          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ganti tema tampilan" aria-pressed="false" title="Ganti tema">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <button class="nav__icon nav__toggle" id="navToggle" aria-label="Buka menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <button type="button" class="icon-btn nav__toggle" id="navToggle" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
         </button>
       </div>
     </nav>
   </header>
 
-  <div class="mobile-menu" id="mobileMenu">
-    <button class="mobile-menu__close" data-close-menu aria-label="Tutup menu">✕</button>
-    <a href="index.html">Home</a>
-    <a href="menu.html" class="active">Menu</a>
-    <a href="about.html">Tentang</a>
-    <a href="contact.html">Kontak</a>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <a href="index.html" class="brand">RaRoti<span>.</span></a>
+      <button type="button" class="icon-btn" data-close-menu aria-label="Tutup menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html">Kontak</a>
+    </div>
+    <div class="mobile-menu__foot">
+      <span>Dari oven, untuk kamu.</span>
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Ganti tema tampilan">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
   </div>
 
   <main>
     <section class="page-hero">
-      <div class="container" data-reveal>
-        <h1>Menu Kami</h1>
-        <p>Setiap roti dibuat dengan bahan organik pilihan dan fermentasi alami — siap untuk sarapanmu.</p>
-        <div class="page-hero__crumb"><a href="index.html">Home</a> / Menu</div>
+      <div class="container">
+        <div class="page-hero__crumb" data-reveal="up"><a href="index.html">Home</a><span>/</span><span>Menu</span></div>
+        <h1 data-reveal="mask">Menu Harian Kami</h1>
+        <p data-reveal="up">Setiap roti dibuat dengan tepung organik pilihan, mentega Prancis, dan fermentasi alami dari dapur RaRoti.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="filters" id="filters" data-reveal>
-          <button class="filter-chip active" data-filter="all">Semua</button>
-          <button class="filter-chip" data-filter="Sourdough">Sourdough</button>
-          <button class="filter-chip" data-filter="Croissant">Croissant</button>
-          <button class="filter-chip" data-filter="Pastry">Pastry</button>
-          <button class="filter-chip" data-filter="Cake">Cake</button>
-          <button class="filter-chip" data-filter="Cookies">Cookies</button>
+        <div class="filter-bar" data-reveal="up">
+          <div class="filters" id="filters" role="group" aria-label="Filter kategori menu">
+            <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-chip" data-filter="Sourdough" aria-pressed="false">Sourdough</button>
+            <button type="button" class="filter-chip" data-filter="Croissant" aria-pressed="false">Croissant</button>
+            <button type="button" class="filter-chip" data-filter="Pastry" aria-pressed="false">Pastry</button>
+            <button type="button" class="filter-chip" data-filter="Cake" aria-pressed="false">Cake</button>
+            <button type="button" class="filter-chip" data-filter="Cookies" aria-pressed="false">Cookies</button>
+          </div>
+          <span class="menu-count" id="menuCount">Memuat katalog...</span>
         </div>
+
         <div class="product-grid" id="menuGrid" data-reveal-group></div>
-        <p class="text-center" id="menuEmpty" style="color:var(--cocoa-light);display:none;padding:var(--space-5);">Belum ada produk di kategori ini.</p>
+        <p class="menu-empty" id="menuEmpty" style="display:none">Belum ada produk di kategori ini.</p>
       </div>
     </section>
   </main>
@@ -76,10 +97,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand brand--large">RaRoti<span>.</span></a>
-          <p>Bakery artisan yang memanggang segar setiap hari dengan bahan organik dan fermentasi alami. Dari oven, untuk kamu.</p>
+          <p>Bakery artisan yang memanggang segar setiap hari dengan bahan organik pilihan dan fermentasi alami. Dari oven, untuk kamu.</p>
         </div>
         <div class="footer-col">
-          <h4>Menu</h4>
+          <h4>Navigasi</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="menu.html">Menu</a></li>
@@ -93,102 +114,44 @@
             <li><a href="menu.html#sourdough">Sourdough</a></li>
             <li><a href="menu.html#croissant">Croissant</a></li>
             <li><a href="menu.html#pastry">Pastry</a></li>
-            <li><a href="menu.html#cake">Cake & Cookies</a></li>
+            <li><a href="menu.html#cake">Cake</a></li>
+            <li><a href="menu.html#cookies">Cookies</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Newsletter</h4>
-          <p>Dapatkan info roti baru & promo spesial.</p>
+          <p>Dapatkan kabar jadwal oven dan menu musiman terbaru.</p>
           <form class="footer-news" id="newsForm">
-            <input type="email" placeholder="Email kamu" required aria-label="Email">
+            <input type="email" placeholder="Email kamu" required aria-label="Alamat email untuk newsletter">
             <button type="submit">Kirim</button>
           </form>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 RaRoti Bakery. All rights reserved.</span>
+        <span>&copy; 2026 RaRoti. Bakery. Seluruh hak cipta dilindungi.</span>
         <span>Dari oven, untuk kamu.</span>
       </div>
     </div>
   </footer>
 
-  <div class="cart-drawer" id="cartDrawer">
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
     <div class="cart-drawer__head">
-      <h3>Keranjang</h3>
-      <button class="cart-drawer__close" data-cart-close aria-label="Tutup keranjang">✕</button>
+      <h3 id="cartTitle">Keranjang</h3>
+      <button type="button" class="icon-btn" data-cart-close aria-label="Tutup keranjang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
     <div class="cart-drawer__body" id="cartBody"></div>
     <div class="cart-drawer__foot">
       <div class="cart-total"><span>Total</span><b id="cartTotal">Rp0</b></div>
-      <button class="btn btn--primary btn--block" onclick="window.location.href='contact.html'">Checkout</button>
+      <a href="contact.html" class="btn btn--primary btn--block">Checkout</a>
     </div>
-  </div>
+  </aside>
   <div class="overlay" id="overlay"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/reveal-animations.js"></script>
-  <script src="assets/js/theme-toggle.js"></script>
-  <script>
-    (function () {
-      const grid = document.getElementById('menuGrid');
-      const empty = document.getElementById('menuEmpty');
-      const ROTI = window.ROTI;
-      if (!grid || !ROTI) return;
-
-      let current = 'all';
-      let all = [];
-
-      function cardHtml(p) {
-        const badgeClass = p.badge === 'New' ? 'product-card__badge--new' : '';
-        return `
-          <a class="product-card" href="product.html?id=${p.id}">
-            <div class="product-card__media">
-              <img src="${ROTI.imgSrc(p)}" alt="${p.name}" loading="lazy">
-              ${p.badge ? `<span class="product-card__badge ${badgeClass}">${p.badge}</span>` : ''}
-              <button class="product-card__quick" aria-label="Tambah ke keranjang" onclick="event.preventDefault(); window.ROTI.addToCart('${p.id}')">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-              </button>
-            </div>
-            <div class="product-card__body">
-              <div class="product-card__cat">${p.category}</div>
-              <div class="product-card__name">${p.name}</div>
-              <div class="product-card__price">${ROTI.fmtIDR(p.price)}</div>
-            </div>
-          </a>`;
-      }
-
-      function render() {
-        const list = current === 'all' ? all : all.filter(p => p.category === current);
-        grid.innerHTML = list.map(cardHtml).join('');
-        empty.style.display = list.length ? 'none' : 'block';
-        // Re-observe reveal elements
-        if (window.__revealObserve) window.__revealObserve();
-      }
-
-      // Filters
-      document.getElementById('filters').addEventListener('click', (e) => {
-        const chip = e.target.closest('.filter-chip');
-        if (!chip) return;
-        document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        current = chip.dataset.filter;
-        render();
-      });
-
-      ROTI.fetchProducts().then((products) => {
-        all = products;
-        ROTI.PRODUCTS = products;
-        render();
-      });
-
-      // Scroll to category anchor if present (e.g. #sourdough)
-      const hash = location.hash.slice(1);
-      if (hash) {
-        const chip = document.querySelector(`[data-filter="${hash}"]`);
-        if (chip) chip.click();
-      }
-    })();
-  </script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/reveal.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
 </body>
 </html>
